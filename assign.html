@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Veerappa | Software Developer</title>
+    <meta name="description" content="Software Developer at Ramaiah Academy">
+    <meta name="keywords" content="web developer, react, developer, full stack">
+    <meta property="og:title" content="Veerappa | SD">
+    <meta property="og:description" content="Check out my portfolio and projects">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Veerappa | SD">
+    <meta name="twitter:description" content="Check out my portfolio and projects">
+    <link rel="stylesheet" href="./assig.css">
+</head>
+<body>
+    <header class="site-header">
+        <nav class="navbar">
+            <div class="logo">VM</div>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><button class="theme-toggle" type="button" aria-label="Toggle theme">🌞</button></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero-section" id="hero">
+            <h1 class="hero-title">Hi I'm Veerappa</h1>
+            <p class="tagline">I build beautiful, fast, accessible websites</p>
+            <div class="hero-buttons">
+                <a href="#projects" class="btn btn-primary">View My Work</a>
+                <a href="#contact" class="btn btn-secondary">Contact Me</a>
+            </div>
+        </section>
+
+        <section class="about-section" id="about">
+            <h2>About Me</h2>
+            <div class="about-content">
+                <figure class="profile-picture">
+                    <img src="./WhatsApp Image 2026-08-21 at 12.36.29.jpeg" alt="Veerappa profile picture" width="200" height="200">
+                    <figcaption>Veerappa - Web Developer</figcaption>
+                </figure>
+                <div class="about-text">
+                    <p>I'm a passionate web developer.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="skills-section" id="skills">
+            <h2>Skills</h2>
+            <div class="skills-grid">
+                <div class="skills-item">HTML</div>
+                <div class="skills-item">CSS</div>
+                <div class="skills-item">JavaScript</div>
+                <div class="skills-item">React</div>
+            </div>
+        </section>
+
+        <section class="project-section" id="projects">
+            <h2>My Projects</h2>
+            <div class="projects-grid">
+                <article class="project-card">
+                    <h3>Weather App</h3>
+                    <p>Real-time weather dashboard.</p>
+                    <div class="project-tags">
+                        <span class="tag">React</span>
+                        <span class="tag">API</span>
+                    </div>
+                    <a href="#contact" class="btn btn-primary">Live Demo</a>
+                    <a href="https://github.com/veerappa-m" class="btn btn-secondary" target="_blank">GitHub</a>
+                </article>
+                <article class="project-card">
+                    <h3>Startup Idea Validator</h3>
+                    <p>A tool for validating startup ideas.</p>
+                    <div class="project-tags">
+                        <span class="tag">JavaScript</span>
+                        <span class="tag">CSS</span>
+                    </div>
+                    <a href="#contact" class="btn btn-primary">Live Demo</a>
+                    <a href="https://github.com/veerappa-m" class="btn btn-secondary" target="_blank">GitHub</a>
+                </article>
+            </div>
+        </section>
+
+        <section id="contact" class="contact-section">
+            <h2>Get In Touch</h2>
+            <form action="" id="contact-form">
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input id="name" name="name" type="text" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input id="email" name="email" type="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea name="message" id="message" required rows="5"></textarea>
+                </div>
+                <button id="submit" type="submit">Send Message</button>
+            </form>
+        </section>
+    </main>
+
+    <footer id="footer">
+        <p>&copy; <span class="footer-year"></span> Veerappa. Built with HTML.</p>
+        <br>
+        <nav>
+            <a href="https://github.com/veerappa-m" target="_blank">GitHub</a>
+            <a href="https://github.com/veerappa-m" target="_blank">LinkedIn</a>
+        </nav>
+    </footer>
+
+    <script src="./assi.js"></script>
+</body>
+</html>
